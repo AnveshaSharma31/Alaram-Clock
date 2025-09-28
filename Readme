@@ -1,0 +1,17 @@
+A Python-based Alarm Clock with GUI built using Tkinter, pygame, and pyttsx3. This project allows users to set multiple alarms with custom sounds, snooze functionality, text-to-speech greetings, motivational quotes, and alarm logging. It combines both functionality and an interactive user experience with a visually appealing interface.
+
+Features
+ ⏰Set Multiple Alarms – Schedule alarms with hours, minutes, and seconds (12-hour AM/PM format).
+ 🎵 Customizable Sounds – Select your favorite music/sound file for the alarm or use the default sound.
+ 😴 Snooze Feature – Option to snooze the alarm for 5 minutes.
+ 🗓️ Alarm Log – Keeps a record of all triggered alarms with timestamps.
+ 🗣️ Text-to-Speech Greeting – Greets you with “Good Morning” and reads motivational quotes.
+ 🌟 Motivational Quotes – Displays random motivational quotes to kick-start your day.
+ 🎨 Custom GUI with Background Image – Interactive, user-friendly interface built using Tkinter and PIL.
+
+🛠️ Tech Stack
+    Programming Language: Python
+    GUI Library: Tkinter, PIL (for images)
+    Audio Library: pygame
+    Text-to-Speech: pyttsx3
+    Threading: Python threading module for running alarms in background
